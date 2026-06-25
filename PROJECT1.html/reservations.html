@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+    content="NIA Restaurant - Authentic Maharashtrian and Indian vegetarian cuisine. Explore our menu, gallery and reservation services.">
+    <title>NIA RESTAURANT | Reservation</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="assets/logo.png">
+</head>
+<body>
+
+        <header>
+        <h1> NIA RESTAURANT</h1>
+        <button id="darkModeBtn">
+            🌙 Dark Mode
+        </button>
+
+        <nav>
+            <ul>
+                <li><a href="index.html"><b> HOME</b></a></li>
+                <li><a href="menu.html"><b> MENU</b></a></li>
+                <li><a href="about.html"><b> ABOUT US</b></a></li>
+                <li><a href="gallery.html"><b> GALLERY</b></a></li>
+                <li><a href="reservations.html"><b> RESERVATIONS</b></a></li>
+                <li><a href="contact.html"><b> CONTACT</b></a></li>
+            </ul>
+        </nav>
+        </header>
+        <br>
+        
+        <main>
+            <section id="reservations">
+
+                <section class="reservation-hero">
+
+                    <h1>Reserve Your Table</h1>
+
+                    <p>
+                        Book your dining experience and enjoy
+                        authentic Maharashtrian hospitality.
+                    </p>
+
+                </section>
+
+            <div id="bookingCounter"></div>
+
+            <p class="reservation-text">
+                Reserve your table today and experience authentic Indian dining.
+                We also offer private dining spaces for family occasions and festivals.
+            </p>
+             
+            <div class="reservation-card">
+
+                <form action="/submit-reservation" method="post">
+                    <fieldset>
+                        <legend>Personal Information</legend>
+
+                        <label for="fullname">Full Name:</label><br>
+                        <input type="text"
+                        id="fullname"
+                        name="fullname"
+                        required
+                        placeholder="Enter your full name">    
+
+                        <label for="email">Email:</label><br>
+                        <input type="email" id="email" name="email" required placeholder="Your email@example"><br><br>
+
+                        <label for="phone">Phone Number:</label><br>
+                        <input type="tel" id="phone" name="phone" required placeholder="+91-xxxxxxxxxx"><br>
+                        
+                    </fieldset><br>
+
+                    <fieldset>
+                        <legend>Reservation Details</legend>
+
+                        <label for="date">Date:</label><br>
+                        <input type="date" id="date" name="date" required><br><br>
+
+                        <label for="time">Time:</label><br>
+                        <input type="time" id="time" name="time" required><br><br>
+
+                        <label for="guests">Number of Guests:</label><br>
+                        <select id="guests" name="guests" required>
+                            <option value="">Select number of guests...</option>
+                            <option value="1">1 Guest</option>
+                            <option value="2">2 Guest</option>
+                            <option value="3">3 Guest</option>
+                            <option value="4">4 Guest</option>
+                            <option value="5">5 Guest</option>
+                            <option value="6">6 Guest</option>
+                            <option value="7">7 Guest</option>
+                            <option value="8">8 Guest</option>
+                            <option value="9+">9+ Guests (Group Booking)</option>
+
+                        </select>
+
+                        <br><br>
+
+                            <label for="occasion">Special Occasion:</label><br>
+                           
+                            <input type="radio" id="none" name="occasion" value="none" checked>
+                            <label for="none">Regular Dining</label><br>
+
+                            <input type="radio" id="birthday"name="occasion" value="birthday">
+                            <label for="birthday">Birthday Celebration</label><br>
+                            
+                            <input type="radio" id="anniversary" name="occasion" value="anniversary">
+                            <label for="diwali">Festival Celebration (Diwali, Holi, etc.)</label><br>
+
+                            <input type="radio" id="business" name="occasion" value="business">
+                            <label for="business">Business Meeting</label><br>
+
+                            <input type="radio" id="other" name="occasion" value="other">
+                            <label for="other">Other Special Event</label><br><br>
+                    </fieldset><br>
+
+                    <fieldset>
+                        <legend>Food Preferences</legend>
+
+                        <p><strong>Dietary Requirements:</strong></p>
+
+                        <input type="checkbox" id="vegetarian" name="diet" value="vegetarian">
+                        <label for="vegetarian">Pure Vegetarian</label><br>
+
+                        <input type="checkbox" id="jain" name="diet" value="join">
+                        <label for="jain">Jain Food (No onion, garlic)</label><br>
+
+                        <input type="checkbox" id="vegan" name="diet" value="vegan">
+                        <label for="vegan">Vegan</label><br>
+
+
+                        <p><strong>Spice Level Preference:</strong></p>
+
+                        <input type="radio" id="mild" name="spice" value="mild">
+                        <label for="mild">Mild</label>
+
+                        <input type="radio" id="medium" name="spice" value="medium" checked>
+                        <label for="medium">Medium</label>
+
+                        <input type="radio" id="spicy" name="spice" value="spicy">
+                        <label for="spicy">Spicy</label>
+
+                        <input type="radio" id="extra-spicy" name="spice" value="extra-spicy">
+                        <label for="extra-spicy">Extra Spicy (Indian Style)</label><br>
+
+                    </fieldset><br>
+
+                    <fieldset>
+                        <legend>Additional Requests</legend>
+
+                        <input type="checkbox" id="ac" name="preferences" value="ac">
+                        <label for="ac">Air-Conditioned Section</label>
+
+                        <input type="checkbox" id="family" name="preferences" value="family">
+                        <label for="family">Family Section</label>
+
+                        <input type="checkbox" id="highchair" name="preferences" value="highchair">
+                        <label for="highchair">High Chair for Kids</label>
+
+                        <input type="checkbox" id="parking" name="preferences" value="parking">
+                        <label for="parking">Parking Assistance Needed</label>
+
+                        <label for="add">Food Allergies or Special Instructions: </label>
+                        <textarea name="add"  rows="5" cols="50" required placeholder="Please mention any allergies or special requirements..."></textarea>
+                        <br>
+
+                    </fieldset><br>
+
+                    <button type="submit" formtarget="_blank">Confirm Reservation</button>
+                    <button type="reset">Clear Form</button>
+
+                </form>
+            </div>
+
+            </section>
+        </main>
+        <br><br>
+
+        
+    <footer>
+
+        <h3>NIA RESTAURANT</h3>
+        <p>
+            Authentic Maharashtrian Cuisine
+        </p>
+        <p>
+            📍 Nagpur, Maharashtra
+        </p>
+        <p>
+            📞 +91 1234567890
+        </p>
+        <p>
+            © 2025 NIA Restaurant
+        </p>
+        <p><a href="index.html"> Back to Home </a></p>
+
+    </footer>
+
+
+<script src="js/script.js"></script>
+
+
+</body>
+</html>
